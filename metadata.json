@@ -1,0 +1,5 @@
+{
+  "name": "BrickBuilder 3D",
+  "description": "A feature-rich 3D brick building editor featuring grid snapping, color selection, rotation, and history management.",
+  "requestFramePermissions": []
+}
